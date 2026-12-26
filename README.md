@@ -91,7 +91,7 @@ Lowering the threshold detects more defaults (higher Recall) at the cost of reje
 
 ```bash
 git clone https://github.com/FatiZo-89/Credit_Scoring_ML.git
-cd <your-repo>
+cd Credit_Scoring_ML
 pip install pandas numpy matplotlib scikit-learn joblib jupyter
 jupyter notebook Credit_Scoring_Model.ipynb
 ```
@@ -113,5 +113,6 @@ Python, pandas, NumPy, scikit-learn, Matplotlib, Jupyter Notebook / Google Colab
 ## Author
 
 **Fatima Zahra ESSAIDI **
-Data Science, AI student (Actuarial Science and Artificial Intelligence)
+Data Science, AI student (Licence Actuarial Science and Artificial Intelligence)
 LinkedIn:(https://www.linkedin.com/in/fatima-zahra-essaidi-1750b2339)
+Email : fatimazahraessaidi8@gmail.com
